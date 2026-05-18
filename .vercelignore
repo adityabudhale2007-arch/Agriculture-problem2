@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules
+.firebase
+coverage
+dist
+farmconnect.db
+farmconnect.db-*
+*.log
